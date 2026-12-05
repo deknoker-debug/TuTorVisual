@@ -26,7 +26,7 @@ public class TuTorVisual implements ClientModInitializer {
             return;
         }
 
-        int fps = MinecraftClient.getCurrentFps();
+        int fps = mc.getCurrentFps();
         int ping = mc.player.networkHandler
                 .getPlayerListEntry(mc.player.getUuid()) != null
                 ? mc.player.networkHandler
