@@ -1,0 +1,20 @@
+
+{
+  "schemaVersion": 1,
+  "id": "tutorvisual",
+  "version": "${version}",
+  "name": "TuTor Visual",
+  "description": "Dark Glass Purple Minecraft HUD",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.tutorvisual.TuTorVisual"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
